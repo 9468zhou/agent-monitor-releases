@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1",
-  "notes": "同步上游 v2.1.0：主窗口与悬浮面板改版、Z.ai 手动 API Key、请求日志状态徽标；保留 WorkBuddy 本地采集接入与 Kimi 加油包额度展示。",
-  "pub_date": "2026-11-30T03:53:54Z",
+  "version": "2.1.4",
+  "notes": "## 新增\n\n- **Agent 资产支持提示词管理。** 在原有 Agent 和 Skill 管理的基础上，新增全局与项目提示词的扫描、预览、上传、下载和安装，覆盖五款工具常用的 `AGENTS.md` 和 `CLAUDE.md` 配置文件。\n- **Windows 和 macOS 截图翻译。** 框选后可以直接提取文字并翻译成简体中文，原文和译文可分别复制。截图在本机识别，翻译沿用灵动岛中已保存的接口配置。\n- **macOS 本地 OCR。** 使用 Apple Vision 提取截图文字，在系统支持时自动检测语言。\n- **灵动岛请求日志。** 「用量」菜单改为「用量与日志」，可在用量统计与请求日志之间切换。日志表显示缓存命中率、首字耗时、总耗时、输出速度和状态，支持按时间、来源和设备筛选、分页与自动刷新。\n- **股票分时点位详情。** 悬浮在折线图上时，竖线和圆点会标出最近的行情点，并显示时间、价格、较昨收的涨跌额和涨跌幅，也可以用方向键查看点位。\n\n## 优化\n\n- **皮肤中心按 Agent 组织。** 从 ZCode 卡片进入后，通过「免注入」和「注入」标签切换会话悬浮窗、桌面宠物、动态壁纸和统计条设置。\n- **请求日志更便于对比。** 表格直接显示缓存命中率，首字耗时与总耗时相邻，总耗时分档着色，请求状态独立成列。\n- **灵动岛悬浮提示和下拉菜单。** 提示与菜单跟随主题和字号，靠近面板边缘时自动调整位置，下拉菜单支持键盘选择。\n- **汇总页 Kimi 凭证额度改为单层排版。** 凭证窗口直接排成与 MiniMax Code 块一致的紧凑行，不再叠加嵌套卡片；多凭证时每条带凭证名、状态和更新时间，加油包余额单独一行。\n\n## 修复\n\n- **Windows 托盘图标缺失自动补注册。** 托盘图标被系统回收后由看门狗自动重新注册，无需重启应用。\n- 修复 Windows 主窗口任务栏图标带深色底板的问题，改用与托盘一致的透明标志。\n- 修复 Codex Pro 100 在界面显示为 `prolite` 的问题，套餐徽标改为 `Pro`。\n- 修复 Windows 截图使用英文 OCR 时容易漏识别中文的问题。已安装相应语言组件时，可直接识别中文、英文和中英混排。\n- 修复股票分时图切换自选标的时可能显示上一只股票走势的问题。",
+  "pub_date": "2026-12-04T13:05:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbmp3U0JTSnBwVGp2cjVHWVhYY0pEV05zT0R6UWdYdXRXTms5dDJoeGZwY0lZUmxIK2N6THpmUUJ3bHpGeUlVc00rNWxHNTNLM1owMnA3SWFSR3dtN21jckJmaDBLYkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDEwNjkwCWZpbGU6QWdlbnQgTW9uaXRvcl8yLjEuMV94NjQtc2V0dXAuZXhlCjBrMUdoeXJ0QnBiKzV5MWhRVGh1eVQ1R2FzRURObE1xbEVqL0h2S0pqQ2xpbk5xRFVpLzd0eWdXbWNoT0tuOXZtVnpFbHNqSUJUcXBjV0dqeVZIeURnPT0K",
-      "url": "https://gh-proxy.com/https://github.com/9468zhou/agent-monitor-releases/releases/download/v2.1.1/AgentMonitor_2.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbmp3U0JTSnBwVHJuRUVTV3RkZENwYklzeVVnNEYrS1RBUHI2QmNaZWJUQUVXejZQdTRMN3Z1N2M5MC9SSmYyTUo5c0FWZFMyWXpuQ1Bnd1c0TFRoS2h6eFl4YW5BZ2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg5MzQ2CWZpbGU6QWdlbnQgTW9uaXRvcl8yLjEuNF94NjQtc2V0dXAuZXhlCnV0ZVJmM3hPUk1hMEZDaElDbTJWSi9LRTN5Um5JejRZaXFLb0JUMmV2TTFObzBaVWJtQi85REJJOW9mUGFQSUUvL2RFQ0dFUkhvQjk0SnBLdzBFNURRPT0K",
+      "url": "https://gh-proxy.com/https://github.com/9468zhou/agent-monitor-releases/releases/download/v2.1.4/AgentMonitor_2.1.4_x64-setup.exe"
     }
   }
 }
